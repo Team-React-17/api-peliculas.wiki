@@ -5,7 +5,7 @@
 
 ### Cuenta Google
 * **email**: teamreact17@gmail.com
-* **password**: react17team
+* **password**: xxxxxxxx
 
 ### Credenciales
 
